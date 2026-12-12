@@ -1,125 +1,115 @@
-run=1 commit=7f420e158dc00a7dd31554156dab56291178e3e2
-jgui=success main=success jar=success
+run=2 commit=418280634fd2ea857e0f8142b81390cf95850005
+jgui=failure main=skipped jar=skipped
 
 ===== jgui: erros =====
-2094:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/GuiRenderer.java:30: error: cannot find symbol
-2095-import net.minecraft.client.renderer.texture.AbstractTexture;
-2096-                                            ^
-2097-  symbol:   class AbstractTexture
-2098-  location: package net.minecraft.client.renderer.texture
-2099:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/GuiRenderer.java:61: error: cannot find symbol
-2100-    void bindTexture(AbstractTexture texture);
-2101-                     ^
-2102-  symbol:   class AbstractTexture
-2103-  location: interface GuiRenderer
-2104:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/versions/Image.java:4: error: cannot find symbol
-2105-import net.minecraft.client.renderer.texture.DynamicTexture;
-2106-                                            ^
-2107-  symbol:   class DynamicTexture
-2108-  location: package net.minecraft.client.renderer.texture
-2109:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/versions/Image.java:131: error: cannot find symbol
-2110-    public DynamicTexture toTexture() {
-2111-           ^
-2112-  symbol:   class DynamicTexture
-2113-  location: class Image
-2114:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiButton.java:43: error: cannot find symbol
-2115-import net.minecraft.client.renderer.RenderPipelines;
-2116-                                    ^
-2117-  symbol:   class RenderPipelines
-2118-  location: package net.minecraft.client.renderer
-2119:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiImage.java:34: error: cannot find symbol
-2120-import net.minecraft.client.renderer.texture.DynamicTexture;
-2121-                                            ^
-2122-  symbol:   class DynamicTexture
-2123-  location: package net.minecraft.client.renderer.texture
-2124:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiImage.java:39: error: cannot find symbol
-2125-    private DynamicTexture texture;
-2126-            ^
-2127-  symbol:   class DynamicTexture
-2128-  location: class AbstractGuiImage<T>
-2129-  where T is a type-variable:
+1849:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/GuiRenderer.java:30: error: cannot find symbol
+1850-import net.minecraft.client.renderer.texture.AbstractTexture;
+1851-                                            ^
+1852-  symbol:   class AbstractTexture
+1853-  location: package net.minecraft.client.renderer.texture
+1854:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/GuiRenderer.java:61: error: cannot find symbol
+1855-    void bindTexture(AbstractTexture texture);
+1856-                     ^
+1857-  symbol:   class AbstractTexture
+1858-  location: interface GuiRenderer
+1859:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/versions/Image.java:4: error: cannot find symbol
+1860-import net.minecraft.client.renderer.texture.DynamicTexture;
+1861-                                            ^
+1862-  symbol:   class DynamicTexture
+1863-  location: package net.minecraft.client.renderer.texture
+1864:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/versions/Image.java:131: error: cannot find symbol
+1865-    public DynamicTexture toTexture() {
+1866-           ^
+1867-  symbol:   class DynamicTexture
+1868-  location: class Image
+1869:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/OffsetGuiRenderer.java:32: error: cannot find symbol
+1870-import net.minecraft.client.renderer.texture.AbstractTexture;
+1871-                                            ^
+1872-  symbol:   class AbstractTexture
+1873-  location: package net.minecraft.client.renderer.texture
+1874:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/OffsetGuiRenderer.java:160: error: cannot find symbol
+1875-    public void bindTexture(AbstractTexture texture) {
+1876-                            ^
+1877-  symbol:   class AbstractTexture
+1878-  location: class OffsetGuiRenderer
+1879:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiImage.java:34: error: cannot find symbol
+1880-import net.minecraft.client.renderer.texture.DynamicTexture;
+1881-                                            ^
+1882-  symbol:   class DynamicTexture
+1883-  location: package net.minecraft.client.renderer.texture
+1884:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiImage.java:39: error: cannot find symbol
+1885-    private DynamicTexture texture;
+1886-            ^
+1887-  symbol:   class DynamicTexture
+1888-  location: class AbstractGuiImage<T>
+1889-  where T is a type-variable:
 --
-2131:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiSlider.java:41: error: cannot find symbol
-2132-import net.minecraft.client.renderer.RenderPipelines;
-2133-                                    ^
-2134-  symbol:   class RenderPipelines
-2135-  location: package net.minecraft.client.renderer
-2136:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiImage.java:182: error: cannot find symbol
-2137-        private final DynamicTexture texture;
-2138-                      ^
-2139-  symbol:   class DynamicTexture
-2140-  location: class Finalizer
-2141:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiImage.java:184: error: cannot find symbol
-2142-        public Finalizer(DynamicTexture texture) {
-2143-                         ^
-2144-  symbol:   class DynamicTexture
-2145-  location: class Finalizer
-2146:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/OffsetGuiRenderer.java:32: error: cannot find symbol
-2147-import net.minecraft.client.renderer.texture.AbstractTexture;
-2148-                                            ^
-2149-  symbol:   class AbstractTexture
-2150-  location: package net.minecraft.client.renderer.texture
-2151:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/OffsetGuiRenderer.java:160: error: cannot find symbol
-2152-    public void bindTexture(AbstractTexture texture) {
-2153-                            ^
-2154-  symbol:   class AbstractTexture
-2155-  location: class OffsetGuiRenderer
-2156:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:40: error: cannot find symbol
-2157-import net.minecraft.client.renderer.texture.AbstractTexture;
-2158-                                            ^
-2159-  symbol:   class AbstractTexture
-2160-  location: package net.minecraft.client.renderer.texture
-2161:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:46: error: cannot find symbol
-2162-import net.minecraft.client.renderer.texture.AbstractTexture;
-2163-                                            ^
-2164-  symbol:   class AbstractTexture
-2165-  location: package net.minecraft.client.renderer.texture
-2166:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:56: error: cannot find symbol
-2167-import com.mojang.renderpearl.api.pipeline.RenderPipeline;
-2168-                                          ^
-2169-  symbol:   class RenderPipeline
-2170-  location: package com.mojang.renderpearl.api.pipeline
-2171:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:58: error: cannot find symbol
-2172-import net.minecraft.client.renderer.RenderPipelines;
-2173-                                    ^
-2174-  symbol:   class RenderPipelines
-2175-  location: package net.minecraft.client.renderer
-2176:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:93: error: package com.mojang.renderpearl.api.vertex does not exist
-2177-import com.mojang.renderpearl.api.vertex.VertexFormat;
-2178-                                        ^
-2179:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:242: error: cannot find symbol
-2180-    public void bindTexture(AbstractTexture texture) {
-2181-                            ^
-2182-  symbol:   class AbstractTexture
-2183-  location: class MinecraftGuiRenderer
-2184-18 errors
+1891:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiImage.java:182: error: cannot find symbol
+1892-        private final DynamicTexture texture;
+1893-                      ^
+1894-  symbol:   class DynamicTexture
+1895-  location: class Finalizer
+1896:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiImage.java:184: error: cannot find symbol
+1897-        public Finalizer(DynamicTexture texture) {
+1898-                         ^
+1899-  symbol:   class DynamicTexture
+1900-  location: class Finalizer
+1901:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:40: error: cannot find symbol
+1902-import net.minecraft.client.renderer.texture.AbstractTexture;
+1903-                                            ^
+1904-  symbol:   class AbstractTexture
+1905-  location: package net.minecraft.client.renderer.texture
+1906:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:46: error: cannot find symbol
+1907-import net.minecraft.client.renderer.texture.AbstractTexture;
+1908-                                            ^
+1909-  symbol:   class AbstractTexture
+1910-  location: package net.minecraft.client.renderer.texture
+1911:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:242: error: cannot find symbol
+1912-    public void bindTexture(AbstractTexture texture) {
+1913-                            ^
+1914-  symbol:   class AbstractTexture
+1915-  location: class MinecraftGuiRenderer
+1916-13 errors
 --
-2188:FAILURE: Build failed with an exception.
-2189-
-2190:* What went wrong:
-2191-Execution failed for task ':jGui:26.4:compileJava'.
-2192-> Compilation failed; see the compiler output below.
-2193:  /home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/GuiRenderer.java:30: error: cannot find symbol
-2194-  import net.minecraft.client.renderer.texture.AbstractTexture;
-2195-                                              ^
-2196-    symbol:   class AbstractTexture
-2197-    location: package net.minecraft.client.renderer.texture
-2198-  18 errors
+1920:FAILURE: Build failed with an exception.
+1921-
+1922:* What went wrong:
+1923-Execution failed for task ':jGui:26.4:compileJava'.
+1924-> Compilation failed; see the compiler output below.
+1925:  /home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/GuiRenderer.java:30: error: cannot find symbol
+1926-  import net.minecraft.client.renderer.texture.AbstractTexture;
+1927-                                              ^
+1928-    symbol:   class AbstractTexture
+1929-    location: package net.minecraft.client.renderer.texture
+1930-  13 errors
 --
-2204:BUILD FAILED in 11m 7s
-2205-32 actionable tasks: 32 executed
+1936:BUILD FAILED in 3m 8s
+1937-32 actionable tasks: 32 executed
 
 ===== jgui: final =====
-/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/OffsetGuiRenderer.java:32: error: cannot find symbol
-import net.minecraft.client.renderer.texture.AbstractTexture;
-                                            ^
-  symbol:   class AbstractTexture
-  location: package net.minecraft.client.renderer.texture
-/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/OffsetGuiRenderer.java:160: error: cannot find symbol
-    public void bindTexture(AbstractTexture texture) {
-                            ^
-  symbol:   class AbstractTexture
   location: class OffsetGuiRenderer
+/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiImage.java:34: error: cannot find symbol
+import net.minecraft.client.renderer.texture.DynamicTexture;
+                                            ^
+  symbol:   class DynamicTexture
+  location: package net.minecraft.client.renderer.texture
+/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiImage.java:39: error: cannot find symbol
+    private DynamicTexture texture;
+            ^
+  symbol:   class DynamicTexture
+  location: class AbstractGuiImage<T>
+  where T is a type-variable:
+    T extends AbstractGuiImage<T> declared in class AbstractGuiImage
+/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiImage.java:182: error: cannot find symbol
+        private final DynamicTexture texture;
+                      ^
+  symbol:   class DynamicTexture
+  location: class Finalizer
+/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiImage.java:184: error: cannot find symbol
+        public Finalizer(DynamicTexture texture) {
+                         ^
+  symbol:   class DynamicTexture
+  location: class Finalizer
 /home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:40: error: cannot find symbol
 import net.minecraft.client.renderer.texture.AbstractTexture;
                                             ^
@@ -130,25 +120,12 @@ import net.minecraft.client.renderer.texture.AbstractTexture;
                                             ^
   symbol:   class AbstractTexture
   location: package net.minecraft.client.renderer.texture
-/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:56: error: cannot find symbol
-import com.mojang.renderpearl.api.pipeline.RenderPipeline;
-                                          ^
-  symbol:   class RenderPipeline
-  location: package com.mojang.renderpearl.api.pipeline
-/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:58: error: cannot find symbol
-import net.minecraft.client.renderer.RenderPipelines;
-                                    ^
-  symbol:   class RenderPipelines
-  location: package net.minecraft.client.renderer
-/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:93: error: package com.mojang.renderpearl.api.vertex does not exist
-import com.mojang.renderpearl.api.vertex.VertexFormat;
-                                        ^
 /home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:242: error: cannot find symbol
     public void bindTexture(AbstractTexture texture) {
                             ^
   symbol:   class AbstractTexture
   location: class MinecraftGuiRenderer
-18 errors
+13 errors
 
 [Incubating] Problems report is available at: file:///home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/build/reports/problems/problems-report.html
 
@@ -162,351 +139,11 @@ Execution failed for task ':jGui:26.4:compileJava'.
                                               ^
     symbol:   class AbstractTexture
     location: package net.minecraft.client.renderer.texture
-  18 errors
+  13 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights from a Build Scan (powered by Develocity).
 
-BUILD FAILED in 11m 7s
+BUILD FAILED in 3m 8s
 32 actionable tasks: 32 executed
-
-===== main: erros =====
-564:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/GuiRenderer.java:30: error: cannot find symbol
-565-import net.minecraft.client.renderer.texture.AbstractTexture;
-566-                                            ^
-567-  symbol:   class AbstractTexture
-568-  location: package net.minecraft.client.renderer.texture
-569:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/GuiRenderer.java:61: error: cannot find symbol
-570-    void bindTexture(AbstractTexture texture);
-571-                     ^
-572-  symbol:   class AbstractTexture
-573-  location: interface GuiRenderer
-574:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/versions/Image.java:4: error: cannot find symbol
-575-import net.minecraft.client.renderer.texture.DynamicTexture;
-576-                                            ^
-577-  symbol:   class DynamicTexture
-578-  location: package net.minecraft.client.renderer.texture
-579:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/versions/Image.java:131: error: cannot find symbol
-580-    public DynamicTexture toTexture() {
-581-           ^
-582-  symbol:   class DynamicTexture
-583-  location: class Image
-584:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiButton.java:43: error: cannot find symbol
-585-import net.minecraft.client.renderer.RenderPipelines;
-586-                                    ^
-587-  symbol:   class RenderPipelines
-588-  location: package net.minecraft.client.renderer
-589:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiImage.java:34: error: cannot find symbol
-590-import net.minecraft.client.renderer.texture.DynamicTexture;
-591-                                            ^
-592-  symbol:   class DynamicTexture
-593-  location: package net.minecraft.client.renderer.texture
-594:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiImage.java:39: error: cannot find symbol
-595-    private DynamicTexture texture;
-596-            ^
-597-  symbol:   class DynamicTexture
-598-  location: class AbstractGuiImage<T>
-599-  where T is a type-variable:
---
-601:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiSlider.java:41: error: cannot find symbol
-602-import net.minecraft.client.renderer.RenderPipelines;
-603-                                    ^
-604-  symbol:   class RenderPipelines
-605-  location: package net.minecraft.client.renderer
-606:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiImage.java:182: error: cannot find symbol
-607-        private final DynamicTexture texture;
-608-                      ^
-609-  symbol:   class DynamicTexture
-610-  location: class Finalizer
-611:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiImage.java:184: error: cannot find symbol
-612-        public Finalizer(DynamicTexture texture) {
-613-                         ^
-614-  symbol:   class DynamicTexture
-615-  location: class Finalizer
-616:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/OffsetGuiRenderer.java:32: error: cannot find symbol
-617-import net.minecraft.client.renderer.texture.AbstractTexture;
-618-                                            ^
-619-  symbol:   class AbstractTexture
-620-  location: package net.minecraft.client.renderer.texture
-621:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/OffsetGuiRenderer.java:160: error: cannot find symbol
-622-    public void bindTexture(AbstractTexture texture) {
-623-                            ^
-624-  symbol:   class AbstractTexture
-625-  location: class OffsetGuiRenderer
-626:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:40: error: cannot find symbol
-627-import net.minecraft.client.renderer.texture.AbstractTexture;
-628-                                            ^
-629-  symbol:   class AbstractTexture
-630-  location: package net.minecraft.client.renderer.texture
-631:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:46: error: cannot find symbol
-632-import net.minecraft.client.renderer.texture.AbstractTexture;
-633-                                            ^
-634-  symbol:   class AbstractTexture
-635-  location: package net.minecraft.client.renderer.texture
-636:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:56: error: cannot find symbol
-637-import com.mojang.renderpearl.api.pipeline.RenderPipeline;
-638-                                          ^
-639-  symbol:   class RenderPipeline
-640-  location: package com.mojang.renderpearl.api.pipeline
-641:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:58: error: cannot find symbol
-642-import net.minecraft.client.renderer.RenderPipelines;
-643-                                    ^
-644-  symbol:   class RenderPipelines
-645-  location: package net.minecraft.client.renderer
-646:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:93: error: package com.mojang.renderpearl.api.vertex does not exist
-647-import com.mojang.renderpearl.api.vertex.VertexFormat;
-648-                                        ^
-649:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:242: error: cannot find symbol
-650-    public void bindTexture(AbstractTexture texture) {
-651-                            ^
-652-  symbol:   class AbstractTexture
-653-  location: class MinecraftGuiRenderer
-654-18 errors
---
-660:FAILURE: Build failed with an exception.
-661-
-662:* What went wrong:
-663-Execution failed for task ':jGui:26.4:compileJava'.
-664-> Compilation failed; see the compiler output below.
-665:  /home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/GuiRenderer.java:30: error: cannot find symbol
-666-  import net.minecraft.client.renderer.texture.AbstractTexture;
-667-                                              ^
-668-    symbol:   class AbstractTexture
-669-    location: package net.minecraft.client.renderer.texture
-670-  18 errors
---
-676:BUILD FAILED in 3m 7s
-677-159 actionable tasks: 128 executed, 31 up-to-date
-
-===== main: final =====
-                                            ^
-  symbol:   class AbstractTexture
-  location: package net.minecraft.client.renderer.texture
-/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/OffsetGuiRenderer.java:160: error: cannot find symbol
-    public void bindTexture(AbstractTexture texture) {
-                            ^
-  symbol:   class AbstractTexture
-  location: class OffsetGuiRenderer
-/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:40: error: cannot find symbol
-import net.minecraft.client.renderer.texture.AbstractTexture;
-                                            ^
-  symbol:   class AbstractTexture
-  location: package net.minecraft.client.renderer.texture
-/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:46: error: cannot find symbol
-import net.minecraft.client.renderer.texture.AbstractTexture;
-                                            ^
-  symbol:   class AbstractTexture
-  location: package net.minecraft.client.renderer.texture
-/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:56: error: cannot find symbol
-import com.mojang.renderpearl.api.pipeline.RenderPipeline;
-                                          ^
-  symbol:   class RenderPipeline
-  location: package com.mojang.renderpearl.api.pipeline
-/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:58: error: cannot find symbol
-import net.minecraft.client.renderer.RenderPipelines;
-                                    ^
-  symbol:   class RenderPipelines
-  location: package net.minecraft.client.renderer
-/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:93: error: package com.mojang.renderpearl.api.vertex does not exist
-import com.mojang.renderpearl.api.vertex.VertexFormat;
-                                        ^
-/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:242: error: cannot find symbol
-    public void bindTexture(AbstractTexture texture) {
-                            ^
-  symbol:   class AbstractTexture
-  location: class MinecraftGuiRenderer
-18 errors
-
-> Task :jGui:26.3:jar
-
-[Incubating] Problems report is available at: file:///home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/build/reports/problems/problems-report.html
-
-FAILURE: Build failed with an exception.
-
-* What went wrong:
-Execution failed for task ':jGui:26.4:compileJava'.
-> Compilation failed; see the compiler output below.
-  /home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/GuiRenderer.java:30: error: cannot find symbol
-  import net.minecraft.client.renderer.texture.AbstractTexture;
-                                              ^
-    symbol:   class AbstractTexture
-    location: package net.minecraft.client.renderer.texture
-  18 errors
-
-* Try:
-> Check your code and dependencies to fix the compilation error(s)
-> Run with --scan to get full insights from a Build Scan (powered by Develocity).
-
-BUILD FAILED in 3m 7s
-159 actionable tasks: 128 executed, 31 up-to-date
-
-===== jar: erros =====
-191:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/GuiRenderer.java:30: error: cannot find symbol
-192-import net.minecraft.client.renderer.texture.AbstractTexture;
-193-                                            ^
-194-  symbol:   class AbstractTexture
-195-  location: package net.minecraft.client.renderer.texture
-196:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/GuiRenderer.java:61: error: cannot find symbol
-197-    void bindTexture(AbstractTexture texture);
-198-                     ^
-199-  symbol:   class AbstractTexture
-200-  location: interface GuiRenderer
-201:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/versions/Image.java:4: error: cannot find symbol
-202-import net.minecraft.client.renderer.texture.DynamicTexture;
-203-                                            ^
-204-  symbol:   class DynamicTexture
-205-  location: package net.minecraft.client.renderer.texture
-206:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/versions/Image.java:131: error: cannot find symbol
-207-    public DynamicTexture toTexture() {
-208-           ^
-209-  symbol:   class DynamicTexture
-210-  location: class Image
-211:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiButton.java:43: error: cannot find symbol
-212-import net.minecraft.client.renderer.RenderPipelines;
-213-                                    ^
-214-  symbol:   class RenderPipelines
-215-  location: package net.minecraft.client.renderer
-216:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiImage.java:34: error: cannot find symbol
-217-import net.minecraft.client.renderer.texture.DynamicTexture;
-218-                                            ^
-219-  symbol:   class DynamicTexture
-220-  location: package net.minecraft.client.renderer.texture
-221:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiImage.java:39: error: cannot find symbol
-222-    private DynamicTexture texture;
-223-            ^
-224-  symbol:   class DynamicTexture
-225-  location: class AbstractGuiImage<T>
-226-  where T is a type-variable:
---
-228:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiSlider.java:41: error: cannot find symbol
-229-import net.minecraft.client.renderer.RenderPipelines;
-230-                                    ^
-231-  symbol:   class RenderPipelines
-232-  location: package net.minecraft.client.renderer
-233:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiImage.java:182: error: cannot find symbol
-234-        private final DynamicTexture texture;
-235-                      ^
-236-  symbol:   class DynamicTexture
-237-  location: class Finalizer
-238:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/element/AbstractGuiImage.java:184: error: cannot find symbol
-239-        public Finalizer(DynamicTexture texture) {
-240-                         ^
-241-  symbol:   class DynamicTexture
-242-  location: class Finalizer
-243:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/OffsetGuiRenderer.java:32: error: cannot find symbol
-244-import net.minecraft.client.renderer.texture.AbstractTexture;
-245-                                            ^
-246-  symbol:   class AbstractTexture
-247-  location: package net.minecraft.client.renderer.texture
-248:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/OffsetGuiRenderer.java:160: error: cannot find symbol
-249-    public void bindTexture(AbstractTexture texture) {
-250-                            ^
-251-  symbol:   class AbstractTexture
-252-  location: class OffsetGuiRenderer
-253:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:40: error: cannot find symbol
-254-import net.minecraft.client.renderer.texture.AbstractTexture;
-255-                                            ^
-256-  symbol:   class AbstractTexture
-257-  location: package net.minecraft.client.renderer.texture
-258:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:46: error: cannot find symbol
-259-import net.minecraft.client.renderer.texture.AbstractTexture;
-260-                                            ^
-261-  symbol:   class AbstractTexture
-262-  location: package net.minecraft.client.renderer.texture
-263:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:56: error: cannot find symbol
-264-import com.mojang.renderpearl.api.pipeline.RenderPipeline;
-265-                                          ^
-266-  symbol:   class RenderPipeline
-267-  location: package com.mojang.renderpearl.api.pipeline
-268:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:58: error: cannot find symbol
-269-import net.minecraft.client.renderer.RenderPipelines;
-270-                                    ^
-271-  symbol:   class RenderPipelines
-272-  location: package net.minecraft.client.renderer
-273:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:93: error: package com.mojang.renderpearl.api.vertex does not exist
-274-import com.mojang.renderpearl.api.vertex.VertexFormat;
-275-                                        ^
-276:/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:242: error: cannot find symbol
-277-    public void bindTexture(AbstractTexture texture) {
-278-                            ^
-279-  symbol:   class AbstractTexture
-280-  location: class MinecraftGuiRenderer
-281-18 errors
---
-285:FAILURE: Build failed with an exception.
-286-
-287:* What went wrong:
-288-Execution failed for task ':jGui:26.4:compileJava'.
-289-> Compilation failed; see the compiler output below.
-290:  /home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/GuiRenderer.java:30: error: cannot find symbol
-291-  import net.minecraft.client.renderer.texture.AbstractTexture;
-292-                                              ^
-293-    symbol:   class AbstractTexture
-294-    location: package net.minecraft.client.renderer.texture
-295-  18 errors
---
-301:BUILD FAILED in 21s
-302-159 actionable tasks: 1 executed, 158 up-to-date
-
-===== jar: final =====
-/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/OffsetGuiRenderer.java:32: error: cannot find symbol
-import net.minecraft.client.renderer.texture.AbstractTexture;
-                                            ^
-  symbol:   class AbstractTexture
-  location: package net.minecraft.client.renderer.texture
-/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/OffsetGuiRenderer.java:160: error: cannot find symbol
-    public void bindTexture(AbstractTexture texture) {
-                            ^
-  symbol:   class AbstractTexture
-  location: class OffsetGuiRenderer
-/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:40: error: cannot find symbol
-import net.minecraft.client.renderer.texture.AbstractTexture;
-                                            ^
-  symbol:   class AbstractTexture
-  location: package net.minecraft.client.renderer.texture
-/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:46: error: cannot find symbol
-import net.minecraft.client.renderer.texture.AbstractTexture;
-                                            ^
-  symbol:   class AbstractTexture
-  location: package net.minecraft.client.renderer.texture
-/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:56: error: cannot find symbol
-import com.mojang.renderpearl.api.pipeline.RenderPipeline;
-                                          ^
-  symbol:   class RenderPipeline
-  location: package com.mojang.renderpearl.api.pipeline
-/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:58: error: cannot find symbol
-import net.minecraft.client.renderer.RenderPipelines;
-                                    ^
-  symbol:   class RenderPipelines
-  location: package net.minecraft.client.renderer
-/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:93: error: package com.mojang.renderpearl.api.vertex does not exist
-import com.mojang.renderpearl.api.vertex.VertexFormat;
-                                        ^
-/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/MinecraftGuiRenderer.java:242: error: cannot find symbol
-    public void bindTexture(AbstractTexture texture) {
-                            ^
-  symbol:   class AbstractTexture
-  location: class MinecraftGuiRenderer
-18 errors
-
-[Incubating] Problems report is available at: file:///home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/build/reports/problems/problems-report.html
-
-FAILURE: Build failed with an exception.
-
-* What went wrong:
-Execution failed for task ':jGui:26.4:compileJava'.
-> Compilation failed; see the compiler output below.
-  /home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/jGui/versions/26.4/build/preprocessed/main/java/de/johni0702/minecraft/gui/GuiRenderer.java:30: error: cannot find symbol
-  import net.minecraft.client.renderer.texture.AbstractTexture;
-                                              ^
-    symbol:   class AbstractTexture
-    location: package net.minecraft.client.renderer.texture
-  18 errors
-
-* Try:
-> Check your code and dependencies to fix the compilation error(s)
-> Run with --scan to get full insights from a Build Scan (powered by Develocity).
-
-BUILD FAILED in 21s
-159 actionable tasks: 1 executed, 158 up-to-date

@@ -1,0 +1,167 @@
+## jars candidatos
+26.1	36MB	/home/runner/.gradle/caches/essential-loom/26.1/minecraft-client.jar
+26.1	33MB	/home/runner/.gradle/caches/essential-loom/26.1/minecraft-merged.jar
+26.2	37MB	/home/runner/.gradle/caches/essential-loom/26.2/minecraft-client.jar
+26.2	34MB	/home/runner/.gradle/caches/essential-loom/26.2/minecraft-merged.jar
+26.3	39MB	/home/runner/.gradle/caches/essential-loom/26.3/minecraft-client.jar
+26.3	36MB	/home/runner/.gradle/caches/essential-loom/26.3/minecraft-merged.jar
+26.4	40MB	/home/runner/.gradle/caches/essential-loom/26.4/minecraft-client.jar
+26.4	37MB	/home/runner/.gradle/caches/essential-loom/26.4/minecraft-merged.jar
+26.1	33MB	/home/runner/.gradle/caches/essential-loom/minecraftMaven/net/minecraft/minecraft-merged-deobf/26.1/minecraft-merged-deobf-26.1.jar
+26.2	34MB	/home/runner/.gradle/caches/essential-loom/minecraftMaven/net/minecraft/minecraft-merged-deobf/26.2/minecraft-merged-deobf-26.2.jar
+26.3	36MB	/home/runner/.gradle/caches/essential-loom/minecraftMaven/net/minecraft/minecraft-merged-deobf/26.3/minecraft-merged-deobf-26.3.jar
+26.4	37MB	/home/runner/.gradle/caches/essential-loom/minecraftMaven/net/minecraft/minecraft-merged-deobf/26.4/minecraft-merged-deobf-26.4.jar
+26.4	37MB	/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/.gradle/loom-cache/minecraftMaven/net/minecraft/minecraft-merged-14f271e2e3/26.4/minecraft-merged-14f271e2e3-26.4.jar
+26.1	33MB	/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/.gradle/loom-cache/minecraftMaven/net/minecraft/minecraft-merged-30ef8416eb/26.1/minecraft-merged-30ef8416eb-26.1.jar
+26.2	34MB	/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/.gradle/loom-cache/minecraftMaven/net/minecraft/minecraft-merged-30ef8416eb/26.2/minecraft-merged-30ef8416eb-26.2.jar
+26.3	36MB	/home/runner/work/replaymod-26-4/replaymod-26-4/ReplayMod-26.4/.gradle/loom-cache/minecraftMaven/net/minecraft/minecraft-merged-30ef8416eb/26.3/minecraft-merged-30ef8416eb-26.3.jar
+
+## MOVIDAS (mesmo nome simples, pacote diferente): 26.3 -> 26.4
+com.mojang.renderpearl.frontend.shaders.GlslCompiler -> com.mojang.blaze3d.pipeline.GlslCompiler
+com.mojang.renderpearl.frontend.shaders.PipelineBuilder -> com.mojang.blaze3d.pipeline.PipelineBuilder
+com.mojang.renderpearl.api.pipeline.RenderPipeline -> com.mojang.blaze3d.pipeline.RenderPipeline
+net.minecraft.client.renderer.RenderPipelines -> net.minecraft.client.renderer.pipeline.RenderPipelines
+com.mojang.blaze3d.systems.ScissorState -> com.mojang.renderpearl.util.ScissorState
+com.mojang.renderpearl.api.pipeline.ShaderSource -> com.mojang.blaze3d.pipeline.ShaderSource
+com.mojang.renderpearl.backend.api.SpvModule -> com.mojang.renderpearl.api.pipeline.SpvModule
+com.mojang.renderpearl.api.vertex.VertexFormat -> com.mojang.blaze3d.vertex.VertexFormat
+com.mojang.renderpearl.api.vertex.VertexFormatElement -> com.mojang.blaze3d.vertex.VertexFormatElement
+
+## REMOVIDAS (nome simples existia no 26.3 e nao existe no 26.4)
+net.minecraft.client.renderer.texture.AbstractTexture
+net.minecraft.client.model.BabyModelTransform
+net.minecraft.client.multiplayer.ClientSuggestionProvider
+net.minecraft.client.renderer.texture.CubeMapTexture
+net.minecraft.client.renderer.texture.Dumpable
+net.minecraft.client.renderer.texture.DynamicTexture
+net.minecraft.client.renderer.texture.MipmappedTexture
+net.minecraft.client.renderer.oit.OitPipelineSet
+net.minecraft.client.renderer.oit.OitRenderPassProvider
+net.minecraft.client.gui.screens.recipebook.RecipeBookTabButton
+net.minecraft.client.renderer.texture.ReloadableTexture
+net.minecraft.client.renderer.texture.SimpleTexture
+net.minecraft.client.gui.font.TextFieldHelper
+net.minecraft.client.renderer.texture.TickableTexture
+
+## NOVAS no 26.4 (nome simples inexistente no 26.3)
+net.minecraft.client.gui.components.AbstractCycleButton
+net.minecraft.client.model.ArmorStandModelTransformer
+com.mojang.realmsclient.client.worldupload.AzureBlobUploader
+net.minecraft.client.model.monster.zombie.BabyFrostbiteModel
+net.minecraft.client.renderer.texture.Base64TextureProvider2d
+net.minecraft.client.renderer.pipeline.variant.BlockRenderPipelineVariant
+net.minecraft.client.core.registries.BuiltInClientRegistries
+com.mojang.renderpearl.util.dx.COMUnknown
+net.minecraft.client.core.registries.ClientRegistries
+net.minecraft.client.multiplayer.ClientSuggestionContext
+com.mojang.realmsclient.client.worldupload.ContentV2UploadException
+com.mojang.realmsclient.client.worldupload.ContentV2WorldUploader
+net.minecraft.client.gui.components.inventory.CrafterSlotWidget
+net.minecraft.client.renderer.texture.CubemapTextureProvider
+com.mojang.renderpearl.util.dx.d3d12.D3D12CommandAllocator
+com.mojang.renderpearl.util.dx.d3d12.D3D12CommandQueue
+com.mojang.renderpearl.util.dx.d3d12.D3D12CommandQueueDesc
+com.mojang.renderpearl.util.dx.d3d12.D3D12Device
+com.mojang.renderpearl.util.dx.d3d12.D3D12DeviceChild
+com.mojang.renderpearl.util.dx.d3d12.D3D12Fence
+com.mojang.renderpearl.backend.vulkan.D3D12GpuSurface
+com.mojang.renderpearl.util.dx.d3d12.D3D12GraphicsCommandList
+com.mojang.renderpearl.util.dx.d3d12.D3D12HeapProperties
+com.mojang.renderpearl.util.dx.d3d12.D3D12Object
+com.mojang.renderpearl.util.dx.d3d12.D3D12Pageable
+com.mojang.renderpearl.util.dx.d3d12.D3D12Resource
+com.mojang.renderpearl.util.dx.d3d12.D3D12ResourceDesc
+com.mojang.renderpearl.util.dx.DXConst
+com.mojang.renderpearl.util.dx.dxgi.DXGIAdapter
+com.mojang.renderpearl.util.dx.dxgi.DXGIDeviceSubObject
+com.mojang.renderpearl.util.dx.dxgi.DXGIFactory5
+com.mojang.renderpearl.util.dx.dxgi.DXGIObject
+com.mojang.renderpearl.util.dx.dxgi.DXGISampleDesc
+com.mojang.renderpearl.util.dx.dxgi.DXGISwapchain3
+com.mojang.renderpearl.util.dx.dxgi.DXGISwapchainDesc1
+com.mojang.renderpearl.util.dx.DXUtils
+net.minecraft.client.gui.components.debug.DebugColumn
+net.minecraft.client.gui.components.debug.DebugCustomRenderer
+net.minecraft.client.gui.components.debug.DebugEntryChunkLoadStatus
+net.minecraft.client.gui.components.debug.DebugEntryChunkSectionStatus
+net.minecraft.client.gui.components.debug.DebugEntryEnvironmentAttribute
+net.minecraft.client.gui.components.debug.DebugEntryLightmapTexture
+net.minecraft.client.gui.screens.debug.DebugEnvironmentAttributeOptionsScreen
+net.minecraft.client.gui.components.debug.DebugFact
+net.minecraft.client.gui.components.debug.DebugFacts
+net.minecraft.client.gui.components.debug.DebugGroup
+net.minecraft.client.gui.components.debug.DebugGroupContents
+net.minecraft.client.gui.components.debug.DebugGroups
+net.minecraft.client.gui.components.debug.DebugLineWithColorSwatchRenderer
+net.minecraft.client.renderer.pipeline.variant.DebugPrimitiveRenderPipelineVariant
+com.mojang.renderpearl.backend.vulkan.DescriptorPool
+net.minecraft.client.gui.screens.reporting.DiscardReportWarningScreen
+net.minecraft.client.resources.server.DownloadCacheCleaner
+net.minecraft.client.resources.server.DownloadQueue
+com.mojang.realmsclient.dto.DownloadSessionResponseDto
+net.minecraft.client.gui.screens.reporting.DraftIconButton
+net.minecraft.client.gui.components.inventory.EnchantmentOptionButton
+net.minecraft.client.gui.screens.social.EntityPortraitWidget
+net.minecraft.client.renderer.pipeline.variant.EntityRenderPipelineVariant
+net.minecraft.client.renderer.debug.EnvironmentAttributeDebugRenderer
+net.minecraft.client.renderer.texture.ExternalTextureProvider
+net.minecraft.client.particle.FreezingParticle
+net.minecraft.client.gui.screens.friends.FriendOptionsScreen
+net.minecraft.client.gui.screens.friends.FriendsListActions
+net.minecraft.client.gui.screens.friends.FriendsListFilter
+net.minecraft.client.gui.screens.friends.FriendsListOrder
+net.minecraft.client.model.monster.zombie.FrostbiteModel
+net.minecraft.client.renderer.entity.layers.FrostbiteOuterLayer
+net.minecraft.client.renderer.entity.FrostbiteRenderer
+com.mojang.renderpearl.backend.opengl.GlGlobalState
+net.minecraft.client.gui.narration.GroupNarration
+net.minecraft.client.gui.GuiPipeline
+net.minecraft.client.renderer.pipeline.variant.GuiRenderPipelineVariant
+com.mojang.renderpearl.util.dx.IID
+net.minecraft.client.gui.components.inventory.IconRadioButton
+net.minecraft.client.renderer.pipeline.variant.ItemRenderPipelineVariant
+net.minecraft.client.gui.components.ItemTabButton
+net.minecraft.client.gui.screens.inventory.JukeboxScreen
+net.minecraft.client.renderer.pipeline.variant.LineRenderPipelineVariant
+net.minecraft.client.gui.components.LoadingButton
+com.mojang.renderpearl.util.dx.OutPtrHelper
+net.minecraft.client.renderer.pipeline.variant.ParticleRenderPipelineVariant
+com.mojang.renderpearl.frontend.shaders.PipelineValidator
+com.mojang.renderpearl.util.PlatformUtil
+net.minecraft.client.gui.screens.social.PlayerInteractionsTab
+net.minecraft.client.gui.screens.social.PlayerOptionsScreen
+net.minecraft.client.gui.screens.friends.PlayerProfileWidget
+net.minecraft.client.gui.screens.social.PlayerStatus
+net.minecraft.client.gui.screens.social.PresenceAwareScreen
+net.minecraft.client.gui.screens.friends.PresenceStatusWidget
+com.mojang.blaze3d.vertex.PulledFormats
+com.mojang.renderpearl.backend.vulkan.RenderPassCache
+com.mojang.renderpearl.api.pipeline.RenderPassLayout
+net.minecraft.client.renderer.RenderPassLayouts
+net.minecraft.client.renderer.pipeline.variant.RenderPipelineVariant
+net.minecraft.client.gui.components.ScaledWidgetSprites
+com.mojang.blaze3d.vertex.SectionBufferBuilder
+net.minecraft.client.gui.components.inventory.SlotGroup
+net.minecraft.client.gui.components.inventory.SlotWidget
+com.mojang.realmsclient.client.worldupload.SocksUploadHttpClient
+net.minecraft.client.gui.components.SpriteIconCycleButton
+com.mojang.renderpearl.api.pipeline.StencilTest
+net.minecraft.client.renderer.pipeline.variant.TerrainRenderPipelineVariant
+net.minecraft.client.renderer.pipeline.variant.TextRenderPipelineVariant
+net.minecraft.client.renderer.texture.TextureHandle
+net.minecraft.client.renderer.texture.TextureProvider
+net.minecraft.client.renderer.texture.TextureProvider2d
+net.minecraft.client.renderer.texture.TextureProviderMipped2d
+net.minecraft.client.renderer.texture.TextureResources
+net.minecraft.client.gui.components.Updatable
+com.mojang.realmsclient.client.worldupload.UploadCancellation
+com.mojang.realmsclient.client.worldupload.UploadHttpClient
+com.mojang.realmsclient.client.worldupload.UploadPlan
+com.mojang.realmsclient.dto.UploadProcessingStatusResponseDto
+com.mojang.realmsclient.client.worldupload.UploadRetry
+com.mojang.realmsclient.client.worldupload.UploadSession
+com.mojang.realmsclient.client.worldupload.UploadSessionClient
+com.mojang.realmsclient.dto.UploadSessionResponseDto
+net.minecraft.client.renderer.texture.VanillaTextureProvider2d
+net.minecraft.client.renderer.pipeline.variant.VariantValuesList
+com.mojang.renderpearl.util.dx.Win32Handle
