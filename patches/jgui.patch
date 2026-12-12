@@ -1,0 +1,47 @@
+diff --git a/root.gradle.kts b/root.gradle.kts
+index 44b44c1..c38e3ac 100644
+--- a/root.gradle.kts
++++ b/root.gradle.kts
+@@ -20,6 +20,7 @@ license {
+ preprocess {
+     strictExtraMappings.set(true)
+ 
++    val mc26_04_00 = createNode("26.4", 26_04_00, "yarn")
+     val mc26_03_00 = createNode("26.3", 26_03_00, "yarn")
+     val mc26_02_00 = createNode("26.2", 26_02_00, "yarn")
+     val mc26_01_00 = createNode("26.1", 26_01_00, "yarn")
+@@ -53,6 +54,7 @@ preprocess {
+     val mc10800 = createNode("1.8", 10800, "srg")
+     val mc10710 = createNode("1.7.10", 10710, "srg")
+ 
++    mc26_04_00.link(mc26_03_00, file("versions/mapping-fabric-26.4-26.3.txt"))
+     mc26_03_00.link(mc26_02_00, file("versions/mapping-fabric-26.3-26.2.txt"))
+     mc26_02_00.link(mc26_01_00)
+     mc26_01_00.link(mc12111, file("versions/mapping-fabric-26.1-1.21.11.txt"))
+diff --git a/settings.gradle.kts b/settings.gradle.kts
+index 121d08c..00ddb6b 100644
+--- a/settings.gradle.kts
++++ b/settings.gradle.kts
+@@ -11,7 +11,7 @@ pluginManagement {
+         maven("https://repo.essential.gg/repository/maven-public")
+     }
+     plugins {
+-        id("gg.essential.multi-version.root") version "0.7.2"
++        id("gg.essential.multi-version.root") version "0.7.5"
+     }
+ }
+ 
+@@ -51,6 +51,7 @@ listOf(
+         "26.1",
+         "26.2",
+         "26.3",
++        "26.4",
+ ).forEach { version ->
+     include(":$version")
+     project(":$version").apply {
+diff --git a/versions/26.4/.gitkeep b/versions/26.4/.gitkeep
+new file mode 100644
+index 0000000..e69de29
+diff --git a/versions/mapping-fabric-26.4-26.3.txt b/versions/mapping-fabric-26.4-26.3.txt
+new file mode 100644
+index 0000000..e69de29

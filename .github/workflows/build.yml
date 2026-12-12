@@ -1,0 +1,175 @@
+name: Build ReplayMod 26.4
+
+on:
+  push:
+    branches: [ci/build-workflow]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Liberar espaco em disco
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /usr/local/.ghcup /opt/hostedtoolcache/CodeQL || true
+          df -h /
+
+      - uses: actions/setup-java@v4
+        id: j8
+        with: { distribution: temurin, java-version: '8' }
+      - uses: actions/setup-java@v4
+        id: j16
+        continue-on-error: true
+        with: { distribution: temurin, java-version: '16' }
+      - uses: actions/setup-java@v4
+        id: j16z
+        if: steps.j16.outcome != 'success'
+        with: { distribution: zulu, java-version: '16' }
+      - uses: actions/setup-java@v4
+        id: j17
+        with: { distribution: temurin, java-version: '17' }
+      - uses: actions/setup-java@v4
+        id: j25
+        with: { distribution: temurin, java-version: '25' }
+      - uses: actions/setup-java@v4
+        id: j21
+        with: { distribution: temurin, java-version: '21' }
+
+      - name: Restaurar cache do Gradle
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-${{ github.run_id }}
+          restore-keys: |
+            gradle-
+
+      - name: Baixar ReplayMod oficial e aplicar patches
+        run: |
+          set -e
+          P="$GITHUB_WORKSPACE/patches"
+          git clone --depth 1 --recurse-submodules --shallow-submodules https://github.com/ReplayMod/ReplayMod.git ReplayMod-26.4
+          cd ReplayMod-26.4
+          echo "upstream HEAD: $(git rev-parse HEAD)"
+          if [ -e versions/26.4 ]; then echo "AVISO: o upstream JA TEM 26.4"; fi
+          git apply --whitespace=nowarn "$P/main.patch"
+          (cd jGui && git apply --whitespace=nowarn "$P/jgui.patch")
+          for p in "$P"/studio/*.patch; do
+            if [ -e "$p" ]; then (cd libs/ReplayStudio && git apply --whitespace=nowarn "$p"); fi
+          done
+          git status --short | head -20
+
+      - name: Configurar Gradle (toolchains)
+        run: |
+          mkdir -p ~/.gradle
+          {
+            echo "org.gradle.java.installations.auto-detect=false"
+            echo "org.gradle.java.installations.paths=${{ steps.j8.outputs.path }},${{ steps.j16.outputs.path || steps.j16z.outputs.path }},${{ steps.j17.outputs.path }},${{ steps.j21.outputs.path }},${{ steps.j25.outputs.path }}"
+            echo "org.gradle.daemon=false"
+          } >> ~/.gradle/gradle.properties
+          cat ~/.gradle/gradle.properties
+
+      - name: Compilar jGui 26.4
+        id: jgui
+        env:
+          JAVA_HOME: ${{ steps.j21.outputs.path }}
+        run: |
+          export PATH="$JAVA_HOME/bin:$PATH"
+          java -version
+          cd ReplayMod-26.4
+          ./gradlew --no-parallel --no-configure-on-demand --console=plain :jGui:26.4:compileJava 2>&1 | tee "$GITHUB_WORKSPACE/jgui.log"
+
+      - name: Compilar ReplayMod 26.4
+        id: main
+        if: steps.jgui.outcome == 'success'
+        env:
+          JAVA_HOME: ${{ steps.j21.outputs.path }}
+        run: |
+          export PATH="$JAVA_HOME/bin:$PATH"
+          cd ReplayMod-26.4
+          ./gradlew --no-parallel --no-configure-on-demand --console=plain :26.4:compileJava 2>&1 | tee "$GITHUB_WORKSPACE/main.log"
+
+      - name: Gerar jar
+        id: jar
+        if: steps.main.outcome == 'success'
+        env:
+          JAVA_HOME: ${{ steps.j21.outputs.path }}
+        run: |
+          export PATH="$JAVA_HOME/bin:$PATH"
+          cd ReplayMod-26.4
+          ./gradlew --no-parallel --no-configure-on-demand --console=plain :26.4:bundleJar 2>&1 | tee "$GITHUB_WORKSPACE/jar.log"
+
+      - name: Resumo do log
+        if: always()
+        run: |
+          {
+            echo "run=${GITHUB_RUN_NUMBER} commit=${GITHUB_SHA}"
+            echo "jgui=${{ steps.jgui.outcome }} main=${{ steps.main.outcome }} jar=${{ steps.jar.outcome }}"
+            for f in jgui main jar; do
+              [ -f "$GITHUB_WORKSPACE/$f.log" ] || continue
+              echo; echo "===== $f: erros ====="
+              grep -v "Could not find class" "$GITHUB_WORKSPACE/$f.log" | grep -nE "error:|What went wrong|FAILURE|Caused by|BUILD (SUCCESSFUL|FAILED)" -A5 | head -250
+              echo; echo "===== $f: final ====="
+              grep -v "Could not find class" "$GITHUB_WORKSPACE/$f.log" | tail -60
+            done
+          } > "$GITHUB_WORKSPACE/summary.txt"
+          head -c 90000 "$GITHUB_WORKSPACE/summary.txt" > "$GITHUB_WORKSPACE/summary-trunc.txt"
+
+      - name: Publicar resumo na branch build-logs
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          rm -rf /tmp/logs && mkdir /tmp/logs && cd /tmp/logs
+          git init -q
+          git config user.name "build-bot"
+          git config user.email "build-bot@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git fetch -q origin build-logs 2>/dev/null; then git checkout -q -b build-logs FETCH_HEAD; else git checkout -q --orphan build-logs; fi
+          mkdir -p logs
+          cp "$GITHUB_WORKSPACE/summary-trunc.txt" logs/latest.txt
+          git add logs
+          git commit -q -m "log: run ${GITHUB_RUN_NUMBER}" || true
+          git push -q origin HEAD:build-logs
+
+      - name: Guardar logs completos
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: logs
+          path: |
+            jgui.log
+            main.log
+            jar.log
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Guardar o jar
+        if: steps.jar.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: replaymod-26.4-jar
+          path: ReplayMod-26.4/versions/26.4/build/libs/*.jar
+          if-no-files-found: warn
+
+      - name: Salvar cache do Gradle
+        if: always()
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-${{ github.run_id }}

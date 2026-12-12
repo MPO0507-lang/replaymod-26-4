@@ -1,0 +1,99 @@
+diff --git a/build.gradle.kts b/build.gradle.kts
+index f74a5b8..9a5b267 100644
+--- a/build.gradle.kts
++++ b/build.gradle.kts
+@@ -101,6 +101,7 @@ dependencies {
+             26_01_00 -> "0.144.3+26.1"
+             26_02_00 -> "0.153.0+26.2"
+             26_03_00 -> "0.162.0+26.3"
++            26_04_00 -> "0.169.3+26.4"
+             else -> throw UnsupportedOperationException()
+         }
+         val fabricApiModules = mutableListOf(
+@@ -186,6 +187,7 @@ dependencies {
+ 
+     if (platform.isFabric) {
+         val modMenuVersion = when {
++            mcVersion >= 26_04_00 -> "21.0.0"
+             mcVersion >= 26_03_00 -> "21.0.0"
+             mcVersion >= 26_02_00 -> "20.0.0-beta.4"
+             mcVersion >= 26_01_00 -> "18.0.0-alpha.8"
+diff --git a/root.gradle.kts b/root.gradle.kts
+index 0f47944..783dacc 100755
+--- a/root.gradle.kts
++++ b/root.gradle.kts
+@@ -5,7 +5,7 @@ import org.gradle.process.ExecOperations
+ 
+ plugins {
+     id("gg.essential.multi-version.root")
+-    id("gg.essential.loom") version "1.15.48" apply false
++    id("gg.essential.loom") version "1.15.54" apply false
+     kotlin("jvm") version "2.3.20" apply false
+     id("com.github.hierynomus.license") version "0.15.0"
+ }
+@@ -215,6 +215,7 @@ defaultTasks("bundleJar")
+ preprocess {
+     strictExtraMappings.set(true)
+ 
++    val mc26_04_00 = createNode("26.4", 26_04_00, "yarn")
+     val mc26_03_00 = createNode("26.3", 26_03_00, "yarn")
+     val mc26_02_00 = createNode("26.2", 26_02_00, "yarn")
+     val mc26_01_00 = createNode("26.1", 26_01_00, "yarn")
+@@ -253,6 +254,7 @@ preprocess {
+     val mc10800 = createNode("1.8", 10800, "srg")
+     val mc10710 = createNode("1.7.10", 10710, "srg")
+ 
++    mc26_04_00.link(mc26_03_00, file("versions/mapping-fabric-26.4-26.3.txt"))
+     mc26_03_00.link(mc26_02_00, file("versions/mapping-fabric-26.3-26.2.txt"))
+     mc26_02_00.link(mc26_01_00, file("versions/mapping-fabric-26.2-26.1.txt"))
+     mc26_01_00.link(mc12111, file("versions/mapping-fabric-26.1-1.21.11.txt"))
+diff --git a/settings.gradle.kts b/settings.gradle.kts
+index ed17646..6882fb0 100644
+--- a/settings.gradle.kts
++++ b/settings.gradle.kts
+@@ -11,7 +11,7 @@ pluginManagement {
+         maven("https://repo.essential.gg/repository/maven-public")
+     }
+     plugins {
+-        id("gg.essential.multi-version.root") version "0.7.2"
++        id("gg.essential.multi-version.root") version "0.7.5"
+         id("com.gradleup.shadow") version "9.4.1"
+     }
+ }
+@@ -49,6 +49,7 @@ val jGuiVersions = listOf(
+         "26.1",
+         "26.2",
+         "26.3",
++        "26.4",
+ )
+ val replayModVersions = listOf(
+         // "1.7.10",
+@@ -88,6 +89,7 @@ val replayModVersions = listOf(
+         "26.1",
+         "26.2",
+         "26.3",
++        "26.4",
+ )
+ 
+ rootProject.buildFileName = "root.gradle.kts"
+diff --git a/versions/26.4/.gitkeep b/versions/26.4/.gitkeep
+new file mode 100644
+index 0000000..e69de29
+diff --git a/versions/26.4/src/main/java/com/replaymod/render/gui/progress/VirtualWindow.java b/versions/26.4/src/main/java/com/replaymod/render/gui/progress/VirtualWindow.java
+new file mode 100644
+index 0000000..e69de29
+diff --git a/versions/26.4/src/main/java/com/replaymod/render/hooks/WindowDelegateHolder.java b/versions/26.4/src/main/java/com/replaymod/render/hooks/WindowDelegateHolder.java
+new file mode 100644
+index 0000000..e69de29
+diff --git a/versions/26.4/src/main/java/com/replaymod/render/mixin/Mixin_FixCopyTextureToBuffer_DepthTexture.java b/versions/26.4/src/main/java/com/replaymod/render/mixin/Mixin_FixCopyTextureToBuffer_DepthTexture.java
+new file mode 100644
+index 0000000..e69de29
+diff --git a/versions/26.4/src/main/java/com/replaymod/render/mixin/Mixin_SuppressFramebufferResizeDuringRender.java b/versions/26.4/src/main/java/com/replaymod/render/mixin/Mixin_SuppressFramebufferResizeDuringRender.java
+new file mode 100644
+index 0000000..e69de29
+diff --git a/versions/26.4/src/main/java/com/replaymod/render/mixin/Mixin_UseGuiFramebufferDuringGuiRendering.java b/versions/26.4/src/main/java/com/replaymod/render/mixin/Mixin_UseGuiFramebufferDuringGuiRendering.java
+new file mode 100644
+index 0000000..e69de29
+diff --git a/versions/mapping-fabric-26.4-26.3.txt b/versions/mapping-fabric-26.4-26.3.txt
+new file mode 100644
+index 0000000..e69de29
