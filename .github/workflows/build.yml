@@ -85,6 +85,7 @@ jobs:
         env:
           JAVA_HOME: ${{ steps.j21.outputs.path }}
         run: |
+          set -o pipefail
           export PATH="$JAVA_HOME/bin:$PATH"
           java -version
           cd ReplayMod-26.4
@@ -96,6 +97,7 @@ jobs:
         env:
           JAVA_HOME: ${{ steps.j21.outputs.path }}
         run: |
+          set -o pipefail
           export PATH="$JAVA_HOME/bin:$PATH"
           cd ReplayMod-26.4
           ./gradlew --no-parallel --no-configure-on-demand --console=plain :26.4:compileJava 2>&1 | tee "$GITHUB_WORKSPACE/main.log"
@@ -106,9 +108,17 @@ jobs:
         env:
           JAVA_HOME: ${{ steps.j21.outputs.path }}
         run: |
+          set -o pipefail
           export PATH="$JAVA_HOME/bin:$PATH"
           cd ReplayMod-26.4
           ./gradlew --no-parallel --no-configure-on-demand --console=plain :26.4:bundleJar 2>&1 | tee "$GITHUB_WORKSPACE/jar.log"
+
+      - name: Descobrir classes movidas (26.3 -> 26.4)
+        if: always()
+        continue-on-error: true
+        run: |
+          python3 "$GITHUB_WORKSPACE/scripts/discover.py" > "$GITHUB_WORKSPACE/discover.txt" 2>&1 || true
+          head -c 70000 "$GITHUB_WORKSPACE/discover.txt" > "$GITHUB_WORKSPACE/discover-trunc.txt"
 
       - name: Resumo do log
         if: always()
@@ -140,6 +150,7 @@ jobs:
           if git fetch -q origin build-logs 2>/dev/null; then git checkout -q -b build-logs FETCH_HEAD; else git checkout -q --orphan build-logs; fi
           mkdir -p logs
           cp "$GITHUB_WORKSPACE/summary-trunc.txt" logs/latest.txt
+          cp "$GITHUB_WORKSPACE/discover-trunc.txt" logs/discover.txt || true
           git add logs
           git commit -q -m "log: run ${GITHUB_RUN_NUMBER}" || true
           git push -q origin HEAD:build-logs
